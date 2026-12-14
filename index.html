@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stonecraft Driveways &amp; Patios | Resin, Block Paving &amp; Landscaping in Bristol &amp; Bath</title>
+  <meta
+    name="description"
+    content="Marshalls Register &amp; TrustMark approved driveway and patio specialists serving Bristol, Bath &amp; North Somerset. Resin-bound driveways, block paving, porcelain patios &amp; instant m² estimator."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Demo Attribution Bar -->
+  <div class="demo-bar">
+    <div class="container demo-bar__inner">
+      <span><strong>Live Concept Demo</strong> — Built by <strong>Trade Craft Digital</strong> for UK Driveway &amp; Landscaping Firms</span>
+      <a href="#calculator" class="demo-bar__link">Try the Instant m² Quote Calculator ↓</a>
+    </div>
+  </div>
+
+  <!-- Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <div class="utility-bar__items">
+        <span><span class="dot-live"></span> Booking Spring &amp; Summer Installs — Bristol, Bath &amp; North Somerset</span>
+        <span class="hide-mobile">•</span>
+        <span class="hide-mobile">10-Year Structural Guarantee</span>
+      </div>
+      <a href="tel:01174960418" class="utility-bar__phone">Call Free: <strong>0117 496 0418</strong></a>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Stonecraft Driveways &amp; Patios Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="6" width="11" height="8" rx="1.5" stroke="currentColor" stroke-width="2.2"/>
+            <rect x="17" y="6" width="11" height="8" rx="1.5" stroke="#D97706" stroke-width="2.2"/>
+            <rect x="4" y="18" width="15" height="8" rx="1.5" stroke="#D97706" stroke-width="2.2"/>
+            <rect x="21" y="18" width="7" height="8" rx="1.5" stroke="currentColor" stroke-width="2.2"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <strong>Stonecraft</strong>
+          <small>DRIVEWAYS &amp; PATIOS</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#services">Surfaces</a>
+        <a href="#calculator">m² Calculator</a>
+        <a href="#projects">Recent Projects</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:01174960418" class="btn btn--ghost hide-tablet">0117 496 0418</a>
+        <a href="#calculator" class="btn btn--primary">Instant m² Quote</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="trust-pill">
+            <span class="stars" aria-label="4.9 out of 5 stars">★★★★★</span>
+            <span><strong>4.9/5</strong> from 142 verified Bristol &amp; Bath homeowners</span>
+          </div>
+
+          <h1>Kerb Appeal Built on Proper Foundations. Guaranteed for 10 Years.</h1>
+          <p class="hero__lead">
+            SuDS-compliant resin-bound driveways, Marshalls block paving, and bespoke porcelain &amp; sandstone patios across
+            <strong>Bristol, Bath &amp; North Somerset</strong>. Full excavation, MOT Type 1 sub-base &amp; zero upfront deposit.
+          </p>
+
+          <div class="hero__ctas">
+            <a href="#calculator" class="btn btn--primary btn--lg">Calculate My m² Estimate →</a>
+            <a href="tel:01174960418" class="btn btn--outline-light btn--lg">Call 0117 496 0418</a>
+          </div>
+
+          <div class="hero__badges">
+            <div class="badge-item">
+              <strong>Marshalls</strong>
+              <span>Register Installer</span>
+            </div>
+            <div class="badge-item">
+              <strong>SuDS</strong>
+              <span>Permeable Compliant</span>
+            </div>
+            <div class="badge-item">
+              <strong>10-Year</strong>
+              <span>Written Guarantee</span>
+            </div>
+            <div class="badge-item">
+              <strong>£0</strong>
+              <span>Upfront Deposit</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Card -->
+        <aside class="hero-card" aria-label="Free Site Measure Request">
+          <div class="hero-card__top">
+            <span class="tag tag--green">Free Design &amp; Sample Visit</span>
+            <h2>Book Your Free Measure &amp; Sample Box Visit</h2>
+            <p>We bring real resin, block paving, and porcelain samples to your door so you can match your brickwork in natural daylight.</p>
+          </div>
+
+          <ul class="checklist">
+            <li>Exact laser m² measurement &amp; drainage check</li>
+            <li>Fixed written quotation valid for 30 days</li>
+            <li>Pay nothing until materials arrive on your drive</li>
+          </ul>
+
+          <form class="quick-form" id="heroForm">
+            <div class="form-row">
+              <label for="heroName" class="sr-only">Your Name</label>
+              <input type="text" id="heroName" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-row form-row--split">
+              <div>
+                <label for="heroPhone" class="sr-only">UK Phone Number</label>
+                <input type="tel" id="heroPhone" name="phone" placeholder="Phone (e.g. 07700 900418)" required />
+              </div>
+              <div>
+                <label for="heroPostcode" class="sr-only">Postcode</label>
+                <input type="text" id="heroPostcode" name="postcode" placeholder="Postcode (e.g. BS8)" required />
+              </div>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Book Free Sample Visit</button>
+            <p class="form-note">Direct response from our Bristol survey team within 2 working hours.</p>
+            <div class="form-success" id="heroFormSuccess" hidden>
+              ✓ Request received! Our surveyor will call you shortly to bring sample boards to your property.
+            </div>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip" aria-label="Accreditations">
+      <div class="container trust-strip__inner">
+        <span class="trust-strip__label">Approved &amp; Accredited</span>
+        <div class="trust-strip__logos">
+          <span>Marshalls Register</span>
+          <span>Checkatrade <strong>9.9/10</strong></span>
+          <span>TrustMark Approved</span>
+          <span>Bradstone Assured</span>
+          <span>UV-Stable Resin Certified</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Driveways &amp; Garden Surfaces</span>
+          <h2>Crafted Properly Below the Surface So It Never Sinks or Cracks</h2>
+          <p>Every install uses full-depth excavation, weed membrane, compacted MOT Type 1 sub-base, and proper drainage.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card__icon">✨</div>
+            <h3>Resin-Bound Driveways</h3>
+            <p>Smooth, puddle-free, UV-stable natural aggregate resin surfaces in 18+ stone blends. Fully SuDS permeable — no planning permission needed.</p>
+            <div class="service-card__footer">
+              <span class="price-guide">From <strong>£95 / m²</strong></span>
+              <a href="#calculator" data-preset="resin">Calculate →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">🧱</div>
+            <h3>Block Paving Driveways</h3>
+            <p>Timeless herringbone, tumbled cobble, and contemporary linear blocks with contrasting border courses and recessed tray covers.</p>
+            <div class="service-card__footer">
+              <span class="price-guide">From <strong>£88 / m²</strong></span>
+              <a href="#calculator" data-preset="paving">Calculate →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">🌿</div>
+            <h3>Italian Porcelain Patios</h3>
+            <p>Ultra-clean, non-slip 20mm vitrified outdoor porcelain slabs that resist moss, stains, and frost for modern garden living.</p>
+            <div class="service-card__footer">
+              <span class="price-guide">From <strong>£115 / m²</strong></span>
+              <a href="#calculator" data-preset="porcelain">Calculate →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">🪨</div>
+            <h3>Natural Indian Sandstone</h3>
+            <p>Hand-riven Cotswold buff, Kandla grey, and Raj Green flagstones laid on a full wet mortar bed with weatherproof resin pointing.</p>
+            <div class="service-card__footer">
+              <span class="price-guide">From <strong>£92 / m²</strong></span>
+              <a href="#calculator" data-preset="sandstone">Calculate →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">🏡</div>
+            <h3>Full Garden Transformations</h3>
+            <p>Oak sleeper planters, garden steps, retaining walls, fresh turfing, and low-voltage garden lighting built by one coordinated crew.</p>
+            <div class="service-card__footer">
+              <span class="price-guide">Packages from <strong>£4,500</strong></span>
+              <a href="#calculator" data-preset="porcelain">Calculate →</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">💧</div>
+            <h3>Drainage, Kerbs &amp; Edging</h3>
+            <p>ACO linear channel drains, soakaways, pin kerbs, and bullnose steps to protect your home's damp-proof course.</p>
+            <div class="service-card__footer">
+              <span class="price-guide">Add-on from <strong>£350</strong></span>
+              <a href="#calculator" data-preset="paving">Calculate →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive m² Driveway & Patio Calculator -->
+    <section class="section section--dark" id="calculator">
+      <div class="container">
+        <div class="section-head section-head--light">
+          <span class="eyebrow eyebrow--gold">Instant m² Cost Estimator</span>
+          <h2>Estimate Your Driveway or Patio in 30 Seconds</h2>
+          <p>Pick your surface, slide to your rough size, and select any extras for an instant Bristol &amp; Bath ballpark figure.</p>
+        </div>
+
+        <div class="calc-shell">
+          <div class="calc-inputs">
+            <div class="calc-group">
+              <label class="calc-label">1. Choose Your Surface</label>
+              <div class="option-grid" id="surfaceOptions">
+                <button type="button" class="opt-btn is-active" data-value="resin">Resin-Bound Driveway</button>
+                <button type="button" class="opt-btn" data-value="paving">Block Paving Driveway</button>
+                <button type="button" class="opt-btn" data-value="porcelain">Italian Porcelain Patio</button>
+                <button type="button" class="opt-btn" data-value="sandstone">Indian Sandstone Patio</button>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <div class="slider-head">
+                <label for="areaSlider" class="calc-label">2. Approximate Area Size</label>
+                <span class="slider-badge" id="areaReadout">55 m² (~2–3 cars)</span>
+              </div>
+              <input type="range" id="areaSlider" min="20" max="160" step="5" value="55" class="range-slider" />
+              <div class="slider-scale">
+                <span>20 m² (Small Patio)</span>
+                <span>60 m² (2–3 Car Drive)</span>
+                <span>160 m² (Large Drive)</span>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <label class="calc-label">3. Optional Extras</label>
+              <div class="extras-grid" id="extrasGrid">
+                <label class="extra-check">
+                  <input type="checkbox" value="excavation" checked />
+                  <span>Full Old Surface Excavation &amp; Grab Lorry</span>
+                </label>
+                <label class="extra-check">
+                  <input type="checkbox" value="drainage" checked />
+                  <span>ACO Linear Drainage Channel</span>
+                </label>
+                <label class="extra-check">
+                  <input type="checkbox" value="edging" />
+                  <span>Contrasting Brick / Cobble Border</span>
+                </label>
+                <label class="extra-check">
+                  <input type="checkbox" value="steps" />
+                  <span>New Entrance Step / Recessed Covers</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Result Panel -->
+          <div class="calc-result">
+            <div class="calc-result__badge">Estimated Installed Range (Incl. Materials &amp; VAT)</div>
+            <div class="calc-result__price" id="estimateRange">£5,650 – £6,850</div>
+            <p class="calc-result__meta" id="estimateSummary">
+              55 m² • Resin-Bound Driveway • Est. 3–4 days installation
+            </p>
+
+            <div class="calc-included">
+              <h4>Standard Specification Included:</h4>
+              <ul id="estimateIncludes">
+                <li>200mm excavation, geotextile membrane &amp; MOT Type 1 base</li>
+                <li>Open-graded permeable tarmac binder course</li>
+                <li>18mm UV-stable natural aggregate resin topcoat</li>
+                <li>All waste removed via licensed grab lorry</li>
+                <li>10-year structural &amp; colour-fast guarantee</li>
+              </ul>
+            </div>
+
+            <form class="calc-lead-form" id="calcForm">
+              <p class="calc-lead-form__title">Want an exact laser-measured quote + free sample box?</p>
+              <div class="form-row form-row--split">
+                <input type="text" name="name" placeholder="Your name" required />
+                <input type="text" name="postcode" placeholder="Postcode (e.g. BA1)" required />
+              </div>
+              <div class="form-row">
+                <input type="tel" name="phone" placeholder="UK phone number" required />
+              </div>
+              <button type="submit" class="btn btn--primary btn--full">Book Free Measure &amp; Fixed Quote</button>
+              <div class="form-success" id="calcFormSuccess" hidden>
+                ✓ Estimate saved! Our Bristol surveyor will call you shortly to arrange your free measure &amp; sample visit.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <span class="eyebrow">Completed Local Installs</span>
+            <h2>Recent Driveways &amp; Patios Across Bristol &amp; Bath</h2>
+          </div>
+          <div class="filter-tabs" id="projectFilters" role="tablist" aria-label="Filter Projects">
+            <button type="button" class="filter-tab is-active" data-filter="all">All Work</button>
+            <button type="button" class="filter-tab" data-filter="resin">Resin Driveways</button>
+            <button type="button" class="filter-tab" data-filter="paving">Block Paving</button>
+            <button type="button" class="filter-tab" data-filter="patio">Patios</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-category="resin">
+            <div class="project-card__visual visual--resin">
+              <span class="project-pill">Resin-Bound</span>
+              <span class="project-loc">Clifton, BS8</span>
+            </div>
+            <div class="project-card__body">
+              <h3>65 m² Golden Harvest Resin Driveway &amp; Charcoal Border</h3>
+              <p>Excavated cracked concrete drive, installed new permeable base, ACO drainage, and UV-stable golden-buff resin finish.</p>
+              <div class="project-specs">
+                <span>⏱ 4 Days</span>
+                <span>🛡 10-Yr Guarantee</span>
+                <span>💷 £7,200</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="paving">
+            <div class="project-card__visual visual--paving">
+              <span class="project-pill">Block Paving</span>
+              <span class="project-loc">Keynsham, BS31</span>
+            </div>
+            <div class="project-card__body">
+              <h3>80 m² Charcoal Herringbone Marshalls Block Driveway</h3>
+              <p>Full dig-out with 150mm MOT Type 1 sub-base, silver-grey border course, recessed manhole covers, and kiln-dried sand jointing.</p>
+              <div class="project-specs">
+                <span>⏱ 5 Days</span>
+                <span>🛡 10-Yr Guarantee</span>
+                <span>💷 £8,150</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="patio">
+            <div class="project-card__visual visual--porcelain">
+              <span class="project-pill">Porcelain Patio</span>
+              <span class="project-loc">Westbury-on-Trym, BS9</span>
+            </div>
+            <div class="project-card__body">
+              <h3>45 m² Pale Grey Italian Porcelain Patio &amp; Oak Sleepers</h3>
+              <p>20mm non-slip vitrified slabs primed with slurry mortar, paired with raised sleeper planting beds and fresh roll-out lawn.</p>
+              <div class="project-specs">
+                <span>⏱ 5 Days</span>
+                <span>🛡 10-Yr Guarantee</span>
+                <span>💷 £6,400</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="patio">
+            <div class="project-card__visual visual--sandstone">
+              <span class="project-pill">Indian Sandstone</span>
+              <span class="project-loc">Lansdown, BA1</span>
+            </div>
+            <div class="project-card__body">
+              <h3>50 m² Cotswold Buff Sandstone Terrace &amp; Garden Steps</h3>
+              <p>Natural hand-riven paving laid on full mortar bed with bullnose sandstone steps and weatherproof resin-mortar pointing.</p>
+              <div class="project-specs">
+                <span>⏱ 4 Days</span>
+                <span>🛡 10-Yr Guarantee</span>
+                <span>💷 £5,850</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section section--tint" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Verified Homeowner Reviews</span>
+          <h2>Rated 4.9★ Across Bristol, Bath &amp; North Somerset</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p>“The online m² calculator gave us a realistic budget before we even called. When Tom came out with the resin sample boards, the fixed quote was right inside the range. Four days later we have the best driveway on the street.”</p>
+            <div class="review-card__author">
+              <strong>James &amp; Hannah W.</strong>
+              <span>Clifton, BS8 • Resin-Bound Driveway</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p>“Super tidy crew. They dug out our old sunken paving properly, sorted the rainwater drainage near the garage, and laid Marshalls herringbone blocks to perfection. Zero payment asked until the job was done.”</p>
+            <div class="review-card__author">
+              <strong>Richard Davies</strong>
+              <span>Keynsham, BS31 • Block Paving</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p>“Our rear garden went from a muddy slope to a stunning porcelain terrace with sleeper beds in under a week. Clear communication every single morning and immaculate clean-up.”</p>
+            <div class="review-card__author">
+              <strong>Priya &amp; Sam K.</strong>
+              <span>Bath, BA1 • Porcelain Patio</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Areas + FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-layout">
+        <div>
+          <span class="eyebrow">Areas We Cover</span>
+          <h2>Serving Bristol, Bath &amp; North Somerset</h2>
+          <p class="muted">Our own excavation machinery, grab lorries, and installation teams cover a 25-mile radius around Bristol &amp; Bath.</p>
+          <div class="areas-pills">
+            <span>Bristol</span>
+            <span>Clifton</span>
+            <span>Westbury-on-Trym</span>
+            <span>Redland</span>
+            <span>Keynsham</span>
+            <span>Bath</span>
+            <span>Portishead</span>
+            <span>Clevedon</span>
+            <span>Nailsea</span>
+            <span>Thornbury</span>
+            <span>Yate</span>
+            <span>Chew Valley</span>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <span class="eyebrow">Common Questions</span>
+          <h2>Honest Answers Before We Dig</h2>
+
+          <details class="faq-item" open>
+            <summary>Do I need planning permission for a new front driveway?</summary>
+            <p>Not with our resin-bound driveways or permeable block paving — they are fully SuDS compliant, allowing rainwater to drain naturally without needing council planning permission.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Will a resin driveway turn yellow or crack over time?</summary>
+            <p>Never with us. We only use 100% UV-stable aliphatic resin (never cheap aromatic resin that yellows in sunlight) laid over a properly compacted open-graded tarmac base.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How long before I can park my car on the new driveway?</summary>
+            <p>Block paving can be driven on immediately on completion. Resin-bound driveways can be walked on after 6–8 hours and parked on after 24 hours.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do payments work?</summary>
+            <p>We take £0 upfront when you book. You only pay a materials stage payment once excavation is done and materials are on-site, and the final balance only when you're 100% happy on handover.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="cta-banner">
+      <div class="container cta-banner__inner">
+        <div>
+          <h2>Ready to Transform Your Driveway or Garden?</h2>
+          <p>Try the instant m² calculator or book a free home sample visit across Bristol &amp; Bath today.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a href="#calculator" class="btn btn--primary btn--lg">Open m² Calculator</a>
+          <a href="tel:01174960418" class="btn btn--outline-light btn--lg">0117 496 0418</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <strong class="footer__brand">Stonecraft Driveways &amp; Patios Ltd</strong>
+        <p>Marshalls Register &amp; TrustMark approved driveway, paving, and landscaping specialists serving Bristol, Bath &amp; North Somerset.</p>
+      </div>
+      <div>
+        <h4>Surfaces</h4>
+        <ul>
+          <li><a href="#services">Resin-Bound Driveways</a></li>
+          <li><a href="#services">Block Paving Driveways</a></li>
+          <li><a href="#services">Italian Porcelain Patios</a></li>
+          <li><a href="#calculator">Instant m² Estimator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:01174960418">0117 496 0418</a></li>
+          <li>hello@stonecraft-demo.co.uk</li>
+          <li>Mon–Sat: 7:30am – 6:30pm</li>
+          <li>Free Sample Visits Across BS &amp; BA</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Stonecraft Driveways &amp; Patios (Concept Demo). All rights reserved.</span>
+      <span>Designed &amp; Built by <strong>Trade Craft Digital</strong></span>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bar -->
+  <div class="mobile-bar">
+    <a href="tel:01174960418" class="mobile-bar__call">📞 Call Now</a>
+    <a href="#calculator" class="mobile-bar__quote">Instant m² Quote →</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
