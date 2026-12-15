@@ -101,6 +101,7 @@
   const estimateSummaryEl = document.getElementById("estimateSummary");
   const estimateIncludesEl = document.getElementById("estimateIncludes");
   const waPreviewBubbleEl = document.getElementById("waPreviewBubble");
+  let isVanScan = new URLSearchParams(window.location.search).get("src") === "van";
 
   const extraLabels = {
     excavation: "Excavation",
@@ -142,13 +143,29 @@
     if (waPreviewBubbleEl) {
       const chosenExtras = Array.from(state.extras).map((k) => extraLabels[k]).filter(Boolean);
       const extrasText = chosenExtras.length ? chosenExtras.join(", ") : "Standard Spec Only";
+      const sourceLine = isVanScan
+        ? `• <span>📍 Source: Scanned Van / Driveway Lawn-Board QR</span><br />`
+        : "";
       waPreviewBubbleEl.innerHTML =
         `<strong>New Pre-Qualified Driveway Lead (BS8)</strong><br />` +
+        sourceLine +
         `• ${state.area} m² ${surf.label}<br />` +
         `• Extras: ${extrasText}<br />` +
         `• <span>Guide Price Accepted: ${rangeText}</span>`;
     }
   };
+
+  const simVanBtn = document.getElementById("simulateVanScanBtn");
+  if (simVanBtn) {
+    simVanBtn.addEventListener("click", () => {
+      isVanScan = true;
+      updateEstimate();
+      simVanBtn.textContent = "✓ Van QR Tag Active Above";
+      if (waPreviewBubbleEl) {
+        waPreviewBubbleEl.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    });
+  }
 
   // Surface buttons
   const surfaceOptions = document.getElementById("surfaceOptions");
