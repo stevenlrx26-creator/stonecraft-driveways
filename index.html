@@ -61,11 +61,11 @@
         <a href="#calculator">m² Calculator</a>
         <a href="#projects">Recent Projects</a>
         <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQs</a>
+        <a href="#contact">Contact</a>
       </nav>
 
       <div class="header__actions">
-        <a href="tel:01174960418" class="btn btn--ghost hide-tablet">0117 496 0418</a>
+        <button type="button" class="btn btn--whatsapp hide-tablet js-wa-demo">💬 WhatsApp</button>
         <a href="#calculator" class="btn btn--primary">Instant m² Quote</a>
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
           <span></span><span></span><span></span>
@@ -537,15 +537,94 @@
       </div>
     </section>
 
+    <!-- Dedicated Contact & WhatsApp Photo Quote Section -->
+    <section class="section section--tint" id="contact">
+      <div class="container contact-layout">
+        <div>
+          <span class="eyebrow">Get In Touch</span>
+          <h2>Book a Free Sample Visit or WhatsApp Us Driveway Photos</h2>
+          <p class="muted">
+            Want a quick ballpark on your front driveway or rear garden? Fill in the form below or tap WhatsApp to send
+            a quick photo of your current space straight from your phone.
+          </p>
+
+          <div class="contact-cards">
+            <button type="button" class="contact-method contact-method--wa js-wa-demo">
+              <span class="contact-method__icon">💬</span>
+              <span>
+                <strong>WhatsApp Us Photos of Your Drive / Patio</strong>
+                <small>Tap to open WhatsApp — fast feedback &amp; rough guide prices</small>
+              </span>
+            </button>
+
+            <a href="tel:01174960418" class="contact-method">
+              <span class="contact-method__icon">📞</span>
+              <span>
+                <strong>0117 496 0418</strong>
+                <small>Mon–Sat 7:30am–6:30pm • Free Home Sample-Box Visits</small>
+              </span>
+            </a>
+
+            <div class="contact-method">
+              <span class="contact-method__icon">📍</span>
+              <span>
+                <strong>Bristol &amp; Bath Installation Teams</strong>
+                <small>Covering Bristol, Clifton, Keynsham, Bath &amp; North Somerset</small>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-panel" id="contactForm">
+          <h3>Request a Free Laser Measure &amp; Sample Visit</h3>
+          <div class="form-row form-row--split">
+            <div>
+              <label for="ctName" class="field-label">Your Name</label>
+              <input type="text" id="ctName" name="name" placeholder="e.g. James Walker" required />
+            </div>
+            <div>
+              <label for="ctPostcode" class="field-label">Postcode</label>
+              <input type="text" id="ctPostcode" name="postcode" placeholder="e.g. BS8 4AA" required />
+            </div>
+          </div>
+          <div class="form-row form-row--split">
+            <div>
+              <label for="ctPhone" class="field-label">Phone / WhatsApp Number</label>
+              <input type="tel" id="ctPhone" name="phone" placeholder="e.g. 07700 900418" required />
+            </div>
+            <div>
+              <label for="ctService" class="field-label">Surface Interested In</label>
+              <select id="ctService" name="service" class="select-input">
+                <option value="Resin-Bound Driveway">Resin-Bound Driveway</option>
+                <option value="Block Paving Driveway">Marshalls Block Paving</option>
+                <option value="Italian Porcelain Patio">Italian Porcelain Patio</option>
+                <option value="Indian Sandstone Patio">Indian Sandstone Patio</option>
+                <option value="Full Garden Transformation">Full Garden Transformation</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="ctMessage" class="field-label">Project Notes (Optional)</label>
+            <textarea id="ctMessage" name="message" rows="3" class="textarea-input" placeholder="Rough size, existing surface (e.g. old concrete/tarmac), or preferred timing..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full btn--lg">Send Driveway Enquiry →</button>
+          <div class="form-success" id="contactFormSuccess" hidden>
+            ✓ Enquiry received! Our Bristol surveyor will call or WhatsApp you within 2 working hours.
+          </div>
+        </form>
+      </div>
+    </section>
+
     <!-- Bottom CTA -->
     <section class="cta-banner">
       <div class="container cta-banner__inner">
         <div>
           <h2>Ready to Transform Your Driveway or Garden?</h2>
-          <p>Try the instant m² calculator or book a free home sample visit across Bristol &amp; Bath today.</p>
+          <p>Try the instant m² calculator, book a sample visit, or WhatsApp us a photo across Bristol &amp; Bath today.</p>
         </div>
         <div class="cta-banner__actions">
           <a href="#calculator" class="btn btn--primary btn--lg">Open m² Calculator</a>
+          <button type="button" class="btn btn--whatsapp btn--lg js-wa-demo">💬 WhatsApp Photos</button>
           <a href="tel:01174960418" class="btn btn--outline-light btn--lg">0117 496 0418</a>
         </div>
       </div>
@@ -584,10 +663,47 @@
     </div>
   </footer>
 
-  <!-- Mobile Sticky Bar -->
+  <!-- Floating Desktop WhatsApp Button -->
+  <button type="button" class="wa-float-btn js-wa-demo" aria-label="WhatsApp Us Driveway Photos">
+    💬 WhatsApp Photos
+  </button>
+
+  <!-- Mobile Sticky Call / WhatsApp / Quote Bar -->
   <div class="mobile-bar">
-    <a href="tel:01174960418" class="mobile-bar__call">📞 Call Now</a>
-    <a href="#calculator" class="mobile-bar__quote">Instant m² Quote →</a>
+    <a href="tel:01174960418" class="mobile-bar__call">📞 Call</a>
+    <button type="button" class="mobile-bar__wa js-wa-demo">💬 WhatsApp</button>
+    <a href="#calculator" class="mobile-bar__quote">m² Quote →</a>
+  </div>
+
+  <!-- Interactive Demo WhatsApp Flow Modal -->
+  <div class="wa-modal" id="waDemoModal" hidden>
+    <div class="wa-modal__backdrop" id="waModalBackdrop"></div>
+    <div class="wa-modal__card" role="dialog" aria-modal="true" aria-labelledby="waModalTitle">
+      <div class="wa-modal__header">
+        <strong id="waModalTitle">💬 Homeowner WhatsApp Flow (Live Demo)</strong>
+        <button type="button" class="wa-modal__close" id="waModalClose" aria-label="Close">✕</button>
+      </div>
+      <div class="wa-modal__body">
+        <p class="wa-modal__intro">
+          On your real website, tapping any <strong>WhatsApp</strong> button opens WhatsApp straight to your
+          <code>07...</code> business mobile pre-filled like this:
+        </p>
+        <div class="wa-chat-sim">
+          <span>“Hi Stonecraft, could I send over a photo of our driveway in Bristol for a rough m² quote please?”</span>
+        </div>
+        <p class="wa-modal__cta-note">
+          Want this custom website, m² Slider Calculator &amp; WhatsApp flow built for your driveway/landscaping business?
+        </p>
+        <a
+          href="https://wa.me/27738295222?text=Hi%20Steven%2C%20I%20just%20tested%20your%20Driveways%20Demo%20and%20I%27d%20like%20a%20free%20homepage%20preview"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--whatsapp btn--full"
+        >
+          💬 Message Steven (Trade Craft Digital) on WhatsApp →
+        </a>
+      </div>
+    </div>
   </div>
 
   <script src="script.js"></script>
