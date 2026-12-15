@@ -100,6 +100,14 @@
   const estimateRangeEl = document.getElementById("estimateRange");
   const estimateSummaryEl = document.getElementById("estimateSummary");
   const estimateIncludesEl = document.getElementById("estimateIncludes");
+  const waPreviewBubbleEl = document.getElementById("waPreviewBubble");
+
+  const extraLabels = {
+    excavation: "Excavation",
+    drainage: "ACO Drainage",
+    edging: "Brick Border",
+    steps: "Entrance Step",
+  };
 
   const updateEstimate = () => {
     const surf = surfaceConfig[state.surface];
@@ -116,19 +124,29 @@
 
     const min = surf.rateMin * state.area + extrasMin;
     const max = surf.rateMax * state.area + extrasMax;
+    const rangeText = `${formatGBP(min)} – ${formatGBP(max)}`;
     const days = state.area <= 40 ? "2–3 days" : state.area <= 85 ? "3–5 days" : "5–7 days";
 
     if (areaReadout) {
       areaReadout.textContent = `${state.area} m² (${areaHelperText(state.area)})`;
     }
     if (estimateRangeEl) {
-      estimateRangeEl.textContent = `${formatGBP(min)} – ${formatGBP(max)}`;
+      estimateRangeEl.textContent = rangeText;
     }
     if (estimateSummaryEl) {
       estimateSummaryEl.textContent = `${state.area} m² • ${surf.label} • Est. ${days} installation`;
     }
     if (estimateIncludesEl) {
       estimateIncludesEl.innerHTML = surf.includes.map((i) => `<li>${i}</li>`).join("");
+    }
+    if (waPreviewBubbleEl) {
+      const chosenExtras = Array.from(state.extras).map((k) => extraLabels[k]).filter(Boolean);
+      const extrasText = chosenExtras.length ? chosenExtras.join(", ") : "Standard Spec Only";
+      waPreviewBubbleEl.innerHTML =
+        `<strong>New Pre-Qualified Driveway Lead (BS8)</strong><br />` +
+        `• ${state.area} m² ${surf.label}<br />` +
+        `• Extras: ${extrasText}<br />` +
+        `• <span>Guide Price Accepted: ${rangeText}</span>`;
     }
   };
 
